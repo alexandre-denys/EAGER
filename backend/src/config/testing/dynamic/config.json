@@ -1,0 +1,24 @@
+{
+  "main": {
+    "settings": {
+      "general": {
+        "general": {
+          "debug": false
+        },
+        "testingParams": {
+          "types": []
+        }
+      },
+      "datasets": {
+        "dynamic": {
+          "procedure": []
+        }
+      },
+      "recognizers": {
+        "dynamic": {
+          "modules": []
+        }
+      }
+    }
+  }
+}

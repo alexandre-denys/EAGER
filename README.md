@@ -1,25 +1,23 @@
-# QuantumLeap
-## How to run the QuantumLeap framework?
-1. Install the [Leap Motion SDK (v3.2.1)](https://www.ultraleap.com/downloads/leap-controller/).
-2. Install [Node.js](https://nodejs.org/en/download/) (tested on Node v22).
-3. Install the dependencies.
+# EAGER — Ensemble Learning for Optimizing Adaptable 3D Gesture Recognition
 
-        npm install
-    
-4. Start the framework.
+**MSc Thesis in Computer Science (Specialization in Artificial Intelligence)**
 
-        npm start
+*Université catholique de Louvain (UCLouvain) — Grade: 15.5/20*
 
-5. Access the QuantumLeap UI by accessing [http://localhost:5173/overview](http://localhost:5173/overview) in your browser (the port may be different if another process is was already using it before - the correct URL will be displayed in the terminal).
+EAGER is an ensemble learning framework designed to improve the accuracy and robustness of real-time 3D and inertial gesture recognition systems while maintaining ultra-low inference latency (`< 3ms`).
 
+## Credits & Attribution
 
-## How to add gestural support to your application with QuantumLeap?
-### Configuring QuantumLeap
-Use the QuantumLeap GUI to modify the settings of the framework. 
+This repository builds upon the foundational gesture recognition framework developed by a prior PhD researcher at **UCLouvain**.
 
-### Adding gestures to your application
+**My original contributions in this MSc thesis include:**
 
-    
-## Useful repositories
-* [LUI project](https://github.com/sluyters/LUI): a QuantumLeap-enabled application for browsing multimedia contents.
-* [LeapGesturePlayback](https://github.com/sluyters/LeapGesturePlayback): a simple tool for recording and playing gestures with the Leap Motion Controller
+- Designing and implementing **4 ensemble learning paradigms** across 6 base 3D/inertial gesture recognizers.
+- Engineering custom **ETL data loaders** for heterogeneous CSV/JSON motion-capture and wrist-sensor streams.
+- Building and executing an automated benchmarking suite covering **37,200+ trials across 372 configurations** on three public datasets.
+
+## Ensemble Learning Paradigms
+
+1. **Hybrid Confidence-Majority Voting** — Combines class-vote consensus with recognizer confidence scores to break ties and penalize uncertain predictions.
+2. **Borda Rank Aggregation** — Aggregates full ranked prediction lists across recognizers without requiring calibrated probabilities.
+3. **Meta-Learner Decision Tree Stacking** — Trains a lightweight decision-tree meta-classifier over base recognizer outputs to learn context-dependent recognizer strengths.
